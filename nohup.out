@@ -1,0 +1,31 @@
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+2026-07-11 16:18:51.947 Uvicorn server started on :::8501
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://172.28.0.12:8501
+  External URL: http://35.222.206.82:8501
+
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+2026-07-11 16:20:31.403 Port 8501 is not available
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+2026-07-11 16:30:38.222 Port 8501 is not available
+  Stopping...
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+2026-07-11 16:32:21.457 Uvicorn server started on :::8501
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://172.28.0.12:8501
+  External URL: http://35.222.206.82:8501
+
